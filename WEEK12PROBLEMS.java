@@ -5,14 +5,14 @@ public class WEEK12PROBLEMS {
         // Create Scanner object for user input
         Scanner input = new Scanner(System.in);
 
-        // Take user input for temperature in Celsius
-        double celsius = input.nextDouble();
+        // Take user input for temperature in Fahrenheit
+        double fahrenheit = input.nextDouble();
 
-        // Convert Celsius to Fahrenheit using (°C × 9/5) + 32 = °F
-        double fahrenheitResult = (celsius * 9.0 / 5.0) + 32;
+        // Convert Fahrenheit to Celsius using (°F - 32) x 5/9 = °C
+        double celsiusResult = (fahrenheit - 32) * 5.0 / 9.0;
 
         // Display the result
-        System.out.println("The " + celsius + " celsius is " + fahrenheitResult + " fahrenheit");
+        System.out.println("The " + fahrenheit + " fahrenheit is " + celsiusResult + " celsius");
 
         input.close();
     }
