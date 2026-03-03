@@ -5,16 +5,18 @@ public class WEEK12PROBLEMS {
         // Create Scanner object to take user input from keyboard
         Scanner input = new Scanner(System.in);
 
-        // Take user input for fee and discount percentage
-        double fee = input.nextDouble();
-        double discountPercent = input.nextDouble();
+        // Take user input for height in centimeters
+        double heightCm = input.nextDouble();
 
-        // Compute the discount and discounted fee
-        double discount = (discountPercent / 100) * fee;
-        double discountedFee = fee - discount;
+        // Convert cm to total inches (1 inch = 2.54 cm)
+        double totalInches = heightCm / 2.54;
+
+        // Convert total inches to feet and remaining inches (1 foot = 12 inches)
+        int feet = (int) (totalInches / 12);
+        double inches = totalInches % 12;
 
         // Display the result
-        System.out.println("The discount amount is INR " + discount + " and final discounted fee is INR " + discountedFee);
+        System.out.println("Your Height in cm is " + heightCm + " while in feet is " + feet + " and inches is " + inches);
 
         input.close();
     }
