@@ -5,19 +5,19 @@ public class WEEK12PROBLEMS {
         // Create Scanner object for user input
         Scanner input = new Scanner(System.in);
 
-        // Take user input for a, b, and c as int values
-        int a = input.nextInt();
-        int b = input.nextInt();
-        int c = input.nextInt();
+        // Take user input for a, b, and c as double values
+        double a = input.nextDouble();
+        double b = input.nextDouble();
+        double c = input.nextDouble();
 
-        // Compute integer operations (operator precedence: * and / before + and %)
-        int result1 = a + b * c;   // b*c is evaluated first, then added to a
-        int result2 = a * b + c;   // a*b is evaluated first, then c is added
-        int result3 = c + a / b;   // a/b is evaluated first, then added to c
-        int result4 = a % b + c;   // a%b is evaluated first, then added to c
+        // Compute double operations (operator precedence: * and / before + and %)
+        double result1 = a + b * c;   // b*c is evaluated first, then added to a
+        double result2 = a * b + c;   // a*b is evaluated first, then c is added
+        double result3 = c + a / b;   // a/b is evaluated first, then added to c
+        double result4 = a % b + c;   // a%b is evaluated first, then added to c
 
         // Display the result
-        System.out.println("The results of Int Operations are "
+        System.out.println("The results of Double Operations are "
                 + result1 + ", " + result2 + ", " + result3 + ", and " + result4);
 
         input.close();
