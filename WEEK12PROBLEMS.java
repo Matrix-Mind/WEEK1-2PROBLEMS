@@ -5,18 +5,14 @@ public class WEEK12PROBLEMS {
         // Create Scanner object for user input
         Scanner input = new Scanner(System.in);
 
-        // Take user input for base and height in cm
-        double base   = input.nextDouble();
-        double height = input.nextDouble();
+        // Take user input for perimeter
+        double perimeter = input.nextDouble();
 
-        // Calculate area in square centimeters
-        double areaSqCm = 0.5 * base * height;
-
-        // Convert area to square inches (1 in = 2.54 cm => 1 sq in = 2.54^2 sq cm)
-        double areaSqIn = areaSqCm / (2.54 * 2.54);
+        // Calculate side using Perimeter = 4 * side => side = perimeter / 4
+        double side = perimeter / 4;
 
         // Display the result
-        System.out.println("The Area of the triangle in sq in is " + areaSqIn + " and sq cm is " + areaSqCm);
+        System.out.println("The length of the side is " + side + " whose perimeter is " + perimeter);
 
         input.close();
     }
