@@ -5,15 +5,16 @@ public class WEEK12PROBLEMS {
         // Create Scanner object to take user input from keyboard
         Scanner input = new Scanner(System.in);
 
-        // Declare km variable and take user input
-        double km;
-        km = input.nextDouble();
+        // Take user input for fee and discount percentage
+        double fee = input.nextDouble();
+        double discountPercent = input.nextDouble();
 
-        // Calculate miles using 1 mile = 1.6 km
-        double miles = km / 1.6;
+        // Compute the discount and discounted fee
+        double discount = (discountPercent / 100) * fee;
+        double discountedFee = fee - discount;
 
         // Display the result
-        System.out.println("The total miles is " + miles + " mile for the given " + km + " km");
+        System.out.println("The discount amount is INR " + discount + " and final discounted fee is INR " + discountedFee);
 
         input.close();
     }
