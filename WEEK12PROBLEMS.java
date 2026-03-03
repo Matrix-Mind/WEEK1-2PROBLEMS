@@ -2,21 +2,23 @@ import java.util.Scanner;
 
 public class WEEK12PROBLEMS {
     public static void main(String[] args) {
-        // Create Scanner object to take user input from keyboard
+        // Create Scanner object for user input
         Scanner input = new Scanner(System.in);
 
-        // Take user input for height in centimeters
-        double heightCm = input.nextDouble();
+        // Take user input for two floating point numbers
+        double number1 = input.nextDouble();
+        double number2 = input.nextDouble();
 
-        // Convert cm to total inches (1 inch = 2.54 cm)
-        double totalInches = heightCm / 2.54;
-
-        // Convert total inches to feet and remaining inches (1 foot = 12 inches)
-        int feet = (int) (totalInches / 12);
-        double inches = totalInches % 12;
+        // Perform arithmetic operations
+        double addition       = number1 + number2;
+        double subtraction    = number1 - number2;
+        double multiplication = number1 * number2;
+        double division       = number1 / number2;
 
         // Display the result
-        System.out.println("Your Height in cm is " + heightCm + " while in feet is " + feet + " and inches is " + inches);
+        System.out.println("The addition, subtraction, multiplication, and division value of 2 numbers "
+                + number1 + " and " + number2 + " is "
+                + addition + ", " + subtraction + ", " + multiplication + ", and " + division);
 
         input.close();
     }
