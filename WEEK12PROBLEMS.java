@@ -1,14 +1,12 @@
 public class WEEK12PROBLEMS {
     public static void main(String[] args) {
-        // Define Sam's marks
-        int maths = 94;
-        int physics = 95;
-        int chemistry = 96;
+        // Define distance in kilometers
+        double km = 10.8;
 
-        // Calculate average percentage mark
-        double average = (maths + physics + chemistry) / 3.0;
+        // Convert to miles using 1 km = 1.6 miles
+        double miles = km * 1.6;
 
         // Display the result
-        System.out.println("Sam's average mark in PCM is " + average);
+        System.out.println("The distance " + km + " km in miles is " + miles);
     }
 }
