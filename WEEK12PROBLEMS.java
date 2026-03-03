@@ -1,14 +1,14 @@
 public class WEEK12PROBLEMS {
     public static void main(String[] args) {
-        // Define total pens and number of students
-        int totalPens = 14;
-        int students = 3;
+        // Define fee and discount percentage
+        double fee = 125000;
+        double discountPercent = 10;
 
-        // Calculate pens per student and remaining pens
-        int pensPerStudent = totalPens / students;
-        int remainingPens = totalPens % students;
+        // Calculate discount and discounted fee
+        double discount = (discountPercent / 100) * fee;
+        double discountedFee = fee - discount;
 
         // Display the result
-        System.out.println("The Pen Per Student is " + pensPerStudent + " and the remaining pen not distributed is " + remainingPens);
+        System.out.println("The discount amount is INR " + discount + " and final discounted fee is INR " + discountedFee);
     }
 }
