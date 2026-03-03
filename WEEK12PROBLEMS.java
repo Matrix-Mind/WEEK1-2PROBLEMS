@@ -1,13 +1,14 @@
 public class WEEK12PROBLEMS {
     public static void main(String[] args) {
-        // Define the birth year and current year
-        int birthYear = 2000;
-        int currentYear = 2024;
+        // Define Sam's marks
+        int maths = 94;
+        int physics = 95;
+        int chemistry = 96;
 
-        // Calculate Harry's age
-        int age = currentYear - birthYear;
+        // Calculate average percentage mark
+        double average = (maths + physics + chemistry) / 3.0;
 
         // Display the result
-        System.out.println("Harry's age in " + currentYear + " is " + age);
+        System.out.println("Sam's average mark in PCM is " + average);
     }
 }
