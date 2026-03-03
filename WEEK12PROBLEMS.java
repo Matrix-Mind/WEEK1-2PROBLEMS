@@ -1,15 +1,20 @@
+import java.util.Scanner;
+
 public class WEEK12PROBLEMS {
     public static void main(String[] args) {
-        // Define radius of Earth in km
-        double radiusKm = 6378;
+        // Create Scanner object to take user input from keyboard
+        Scanner input = new Scanner(System.in);
 
-        // Calculate volume in cubic kilometers using (4/3) * pi * r^3
-        double volumeKm = (4.0 / 3.0) * Math.PI * Math.pow(radiusKm, 3);
+        // Declare km variable and take user input
+        double km;
+        km = input.nextDouble();
 
-        // Convert volume to cubic miles using 1 km = 1.6 miles => 1 km^3 = 1.6^3 miles^3
-        double volumeMiles = volumeKm / Math.pow(1.6, 3);
+        // Calculate miles using 1 mile = 1.6 km
+        double miles = km / 1.6;
 
         // Display the result
-        System.out.println("The volume of earth in cubic kilometers is " + volumeKm + " and cubic miles is " + volumeMiles);
+        System.out.println("The total miles is " + miles + " mile for the given " + km + " km");
+
+        input.close();
     }
 }
