@@ -1,15 +1,14 @@
 public class WEEK12PROBLEMS {
     public static void main(String[] args) {
-        // Define cost price and selling price
-        double costPrice = 129;
-        double sellingPrice = 191;
+        // Define total pens and number of students
+        int totalPens = 14;
+        int students = 3;
 
-        // Calculate profit and profit percentage
-        double profit = sellingPrice - costPrice;
-        double profitPercentage = (profit / costPrice) * 100;
+        // Calculate pens per student and remaining pens
+        int pensPerStudent = totalPens / students;
+        int remainingPens = totalPens % students;
 
-        // Display the result using a single print statement
-        System.out.println("The Cost Price is INR " + costPrice + " and Selling Price is INR " + sellingPrice +
-                           "\nThe Profit is INR " + profit + " and the Profit Percentage is " + profitPercentage);
+        // Display the result
+        System.out.println("The Pen Per Student is " + pensPerStudent + " and the remaining pen not distributed is " + remainingPens);
     }
 }
