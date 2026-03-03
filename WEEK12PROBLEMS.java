@@ -5,17 +5,16 @@ public class WEEK12PROBLEMS {
         // Create Scanner object for user input
         Scanner input = new Scanner(System.in);
 
-        // Take user input for distance in feet
-        double distanceInFeet = input.nextDouble();
+        // Take user input for unit price and quantity
+        double unitPrice = input.nextDouble();
+        int quantity     = input.nextInt();
 
-        // Convert feet to yards (1 yard = 3 feet)
-        double distanceInYards = distanceInFeet / 3;
-
-        // Convert yards to miles (1 mile = 1760 yards)
-        double distanceInMiles = distanceInYards / 1760;
+        // Calculate total price
+        double totalPrice = unitPrice * quantity;
 
         // Display the result
-        System.out.println("The distance in yards is " + distanceInYards + " while the distance in miles is " + distanceInMiles);
+        System.out.println("The total purchase price is INR " + totalPrice
+                + " if the quantity " + quantity + " and unit price is INR " + unitPrice);
 
         input.close();
     }
