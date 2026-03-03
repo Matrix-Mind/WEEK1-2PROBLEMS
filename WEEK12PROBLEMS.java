@@ -5,16 +5,17 @@ public class WEEK12PROBLEMS {
         // Create Scanner object for user input
         Scanner input = new Scanner(System.in);
 
-        // Take user input for unit price and quantity
-        double unitPrice = input.nextDouble();
-        int quantity     = input.nextInt();
+        // Take user input for two numbers
+        int number1 = input.nextInt();
+        int number2 = input.nextInt();
 
-        // Calculate total price
-        double totalPrice = unitPrice * quantity;
+        // Calculate quotient using division operator and remainder using modulus operator
+        int quotient  = number1 / number2;
+        int remainder = number1 % number2;
 
         // Display the result
-        System.out.println("The total purchase price is INR " + totalPrice
-                + " if the quantity " + quantity + " and unit price is INR " + unitPrice);
+        System.out.println("The Quotient is " + quotient + " and Reminder is " + remainder
+                + " of two number " + number1 + " and " + number2);
 
         input.close();
     }
