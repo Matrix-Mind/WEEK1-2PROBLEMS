@@ -1,12 +1,15 @@
 public class WEEK12PROBLEMS {
     public static void main(String[] args) {
-        // Define distance in kilometers
-        double km = 10.8;
+        // Define cost price and selling price
+        double costPrice = 129;
+        double sellingPrice = 191;
 
-        // Convert to miles using 1 km = 1.6 miles
-        double miles = km * 1.6;
+        // Calculate profit and profit percentage
+        double profit = sellingPrice - costPrice;
+        double profitPercentage = (profit / costPrice) * 100;
 
-        // Display the result
-        System.out.println("The distance " + km + " km in miles is " + miles);
+        // Display the result using a single print statement
+        System.out.println("The Cost Price is INR " + costPrice + " and Selling Price is INR " + sellingPrice +
+                           "\nThe Profit is INR " + profit + " and the Profit Percentage is " + profitPercentage);
     }
 }
